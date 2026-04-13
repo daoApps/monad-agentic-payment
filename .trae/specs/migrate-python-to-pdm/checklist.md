@@ -1,0 +1,3 @@
+- [x] 成功使用 `pdm` 替换了原本的 `requirements.txt`。
+- [x] `pyproject.toml` 文件正确地包含了所有的项目依赖。
+- [x] `.gitignore` 中更新了忽略 PDM 自动生成的缓存或环境文件的配置。

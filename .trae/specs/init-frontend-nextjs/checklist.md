@@ -1,0 +1,6 @@
+- [x] 成功在 `frontend` 目录下初始化 Next.js App Router 项目
+- [x] 成功集成 Tailwind CSS，并在页面中正常生效
+- [x] 成功初始化 shadcn/ui，基础组件（如 Button、Card）可以正常渲染
+- [x] 成功集成 RainbowKit 和 wagmi，并在界面上展示 ConnectButton
+- [x] 钱包连接组件配置正确，支持切换并连接到 Monad Testnet (Chain ID 10143)
+- [x] Agent Dashboard 页面成功渲染，包含策略配置表单和待审批列表的基础 UI 结构
